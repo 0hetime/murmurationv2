@@ -1,0 +1,42 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Fond dégradé -->
+  <defs>
+    <linearGradient id="bg-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a2e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16213e;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="bird-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4a9eff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6bb5ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="512" height="512" rx="80" fill="url(#bg-gradient)"/>
+
+  <!-- Oiseaux en formation (V) -->
+  <!-- Oiseau central -->
+  <path d="M 256 180 Q 220 200 200 220 Q 220 210 240 200 Q 230 190 220 180 Q 240 190 256 180 Q 272 190 292 180 Q 282 190 272 200 Q 292 210 312 220 Q 292 200 256 180 Z" fill="url(#bird-gradient)" opacity="0.9"/>
+
+  <!-- Oiseau gauche haut -->
+  <path d="M 180 140 Q 160 155 150 165 Q 165 158 180 150 Q 172 143 165 135 Q 180 143 190 135 Q 198 143 210 138 Q 200 150 180 140 Z" fill="url(#bird-gradient)" opacity="0.7" transform="rotate(-15 180 140)"/>
+
+  <!-- Oiseau droit haut -->
+  <path d="M 332 140 Q 312 155 302 165 Q 317 158 332 150 Q 324 143 317 135 Q 332 143 342 135 Q 350 143 362 138 Q 352 150 332 140 Z" fill="url(#bird-gradient)" opacity="0.7" transform="rotate(15 332 140)"/>
+
+  <!-- Oiseau gauche milieu -->
+  <path d="M 140 220 Q 120 235 110 245 Q 125 238 140 230 Q 132 223 125 215 Q 140 223 150 215 Q 158 223 170 218 Q 160 230 140 220 Z" fill="url(#bird-gradient)" opacity="0.6" transform="rotate(-20 140 220)"/>
+
+  <!-- Oiseau droit milieu -->
+  <path d="M 372 220 Q 352 235 342 245 Q 357 238 372 230 Q 364 223 357 215 Q 372 223 382 215 Q 390 223 402 218 Q 392 230 372 220 Z" fill="url(#bird-gradient)" opacity="0.6" transform="rotate(20 372 220)"/>
+
+  <!-- Oiseau gauche bas -->
+  <path d="M 110 300 Q 90 315 80 325 Q 95 318 110 310 Q 102 303 95 295 Q 110 303 120 295 Q 128 303 140 298 Q 130 310 110 300 Z" fill="url(#bird-gradient)" opacity="0.5" transform="rotate(-25 110 300)"/>
+
+  <!-- Oiseau droit bas -->
+  <path d="M 402 300 Q 382 315 372 325 Q 387 318 402 310 Q 394 303 387 295 Q 402 303 412 295 Q 420 303 432 298 Q 422 310 402 300 Z" fill="url(#bird-gradient)" opacity="0.5" transform="rotate(25 402 300)"/>
+
+  <!-- Texte (optionnel) -->
+  <text x="256" y="420" font-family="Arial, sans-serif" font-size="48" font-weight="bold" fill="#4a9eff" text-anchor="middle">MURMUR</text>
+  <text x="256" y="460" font-family="Arial, sans-serif" font-size="24" fill="#6bb5ff" text-anchor="middle" opacity="0.8">ATION</text>
+</svg>
